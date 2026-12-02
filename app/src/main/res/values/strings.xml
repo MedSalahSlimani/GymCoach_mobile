@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">GymCoach</string>
+    <string name="titre_login">Connexion</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_password">Mot de passe</string>
+    <string name="btn_login">Se connecter</string>
+    <string name="btn_goto_inscription">Créer un compte</string>
+    <string name="titre_inscription">Inscription</string>
+    <string name="hint_nom">Nom</string>
+    <string name="btn_inscription">S\'inscrire</string>
+    <string name="btn_retour">Retour</string>
+
+    <string name="titre_accueil">Accueil</string>
+    <string name="btn_logout">Se déconnecter</string>
+
+    <string name="titre_programmes">Programmes</string>
+    <string name="btn_programmes">Voir les programmes</string>
+
+    <string name="titre_exercices">Exercices</string>
+
+    <string name="titre_salles">Salles</string>
+    <string name="btn_salles">Voir les salles</string>
+    <string name="btn_appeler">Appeler</string>
+    <string name="btn_carte">Voir sur la carte</string>
+
+    <string name="titre_favoris">Mes favoris</string>
+    <string name="btn_favoris">Mes favoris</string>
+    <string name="btn_ajouter_favori">Ajouter aux favoris</string>
+    <string name="btn_supprimer">Supprimer</string>
+
+    <string name="titre_profil">Mon profil</string>
+    <string name="btn_profil">Mon profil</string>
+    <string name="desc_photo_profil">Photo de profil</string>
+    <string name="label_favoris">Favoris</string>
+</resources>

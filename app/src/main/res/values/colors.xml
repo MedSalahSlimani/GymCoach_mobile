@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="gym_bg">#F4F5F7</color>
+    <color name="gym_dark">#1F2430</color>
+    <color name="gym_accent">#FF6B35</color>
+    <color name="gym_danger">#D64545</color>
+    <color name="gym_text">#222222</color>
+    <color name="gym_gray">#6B7280</color>
+    <color name="gym_white">#FFFFFF</color>
+    <color name="gym_light">#C9CEDA</color>
+</resources>

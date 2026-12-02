@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "252104719924",
+    "project_id": "gymcoach-bfbe2",
+    "storage_bucket": "gymcoach-bfbe2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:252104719924:android:bbcbe08f657d480f6f5461",
+        "android_client_info": {
+          "package_name": "com.iset.gymcoach"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDzirTIzy3QPJriLYTJRWKQnsapCXCirnY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
